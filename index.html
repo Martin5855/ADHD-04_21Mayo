@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACTIVIDAD PARA DESARROLLAR HABILIDADES Y DESTREZAS (ADHD 04)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+
+
+<body>
+<header>
+    <h2 style="text-align: center;">ACTIVIDAD PARA DESARROLLAR HABILIDADES Y DESTREZAS (ADHD 04)</h2>
+</header>
+<nav>
+    <nav class="navbar navbar-expand-lg color-fondo">
+        <div class="container-fluid">
+            <a class="navbar-brand color-letra" href="index.html">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav">
+                    <ul class="navbar-Nav">
+                        <li class="nav-item">
+                            <a class="nav-link active color-letra" aria-current="page" href="solucion1.html">Solución
+                                1</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active color-letra" href="solucion2.html">Solución 2</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active color-letra" href="solucion3.html">Solución 3</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </nav>
+</nav>
+
+
+
+
+<main>
+    <ul type="♠">
+        <li>¿Qué es TypeScript?</li>
+        <li>TypeScript es un lenguaje de programación desarrollado por Microsoft que funciona como un "superconjunto" de
+            JavaScript. Esto significa que todo código JavaScript válido es también código TypeScript válido, pero
+            TypeScript añade nuevas características, siendo la más importante el tipado estático</li>
+        <li>¿Ventajas que ofrece TypeScript frente a JavaScript y para qué sirve?</li>
+        <li>Mientras que en JavaScript los errores de tipo usualmente se descubren cuando el programa está ejecutándose
+            (en el navegador o servidor), TypeScript los detecta de inmediato mientras escribes el código en tu editor.
+        </li>
+        <li>Detección temprana de errores: Te avisa si estás intentando sumar un texto a un número o si estás pasando el
+            parámetro incorrecto a una función.</li>
+        <li>Autocompletado y herramientas superiores: Al conocer exactamente qué tipo de datos maneja cada variable u
+            objeto, los editores de código (como VS Code) ofrecen sugerencias de autocompletado más precisas y facilitan
+            la refactorización automática.</li>
+        <li>Código autodocumentado: El uso de interfaces y tipos estructurados permite que otros programadores entiendan
+            qué datos espera una función o un objeto con solo mirarlo, sin tener que descifrar la lógica completa.</li>
+        <li>Seguridad en proyectos grandes: Hace que el código sea mucho más escalable y fácil de mantener en equipos de
+            trabajo numerosos, ya que evita cambios accidentales en la estructura de los datos.</li>
+        <li>Soporte moderno garantizado: Permite utilizar características avanzadas de JavaScript (ECMAScript)
+            compilándolas automáticamente a versiones anteriores compatibles con cualquier navegador</li>
+        <li>La regla de oro: ¿Cómo funciona?</li>
+        <li>Los navegadores y entornos como Node.js no entienden TypeScript de forma nativa. Por ello, el código pasa
+            por un proceso llamado compilación (o transpilación):</li>
+
+        <ol type="1">
+            <li>Escribes tu código en un archivo .ts</li>
+            <li>El compilador de TypeScript lo revisa buscando errores.</li>
+            <li>Si todo está correcto, lo transforma y genera un archivo .js limpio y estándar</li>
+            <li>Ese archivo .js resultante es el que finalmente se ejecuta en cualquier plataforma</li>
+        </ol>
+        <li>¿Cómo se instala TypeScript en VSCode?</li>
+        <li>Para instalar TypeScript en VSCode, necesitas tener instalado Node.js, ya que incluye el gestor de paquetes
+            npm necesario para descargar el compilador oficial.</li>
+        <ol type="1">
+            <li>1. Instalar TypeScriptAbre tu terminal en VSCode (o la consola de comandos de tu sistema) y ejecuta el
+                siguiente comando para instalarlo globalmente: bash
+                <b>** npm install -g typescript **</b>
+            </li>
+            <li> Verificar la instalación: Confirma que la instalación fue exitosa ejecutando: <b>** tsc -v **</b> </li>
+            <li> ¿Cómo se compila un archivo TypeScript para convertirlo a JavaScript? Crea un archivo con extensión
+                .ts. Para compilarlo a JavaScript y poder ejecutarlo,
+                usa el comando tsc seguido del nombre de tu archivo en la terminal integrada de VSCode: <b>** tsc
+                    mi-archivo.ts **</b> Resultado: Esto creará un nuevo archivo llamado mi-archivo.js con el código
+                JavaScript equivalente.</li>
+            <li>Compilar un proyecto completo (Recomendado): Para proyectos más grandes, es mejor configurar el
+                compilador para que maneje todos los archivos de tu carpeta automáticamente:</li>
+            <li>1. Genera un archivo de configuración inicial en tu proyecto: bash <b>** npx tsc --init **</b></li>
+            <li>Esto creará un archivo <b>** tsconfig.json **</b> donde puedes definir reglas (como la versión de
+                JavaScript de
+                destino).</li>
+            <li>Simplemente ejecuta:bash <b>** npx tsc **</b> El compilador leerá tu configuración y compilará todos los
+                archivos <b>** .ts **</b>de tu proyecto</li>
+            <li> Modo vigilancia (Auto-compilación): Si quieres que el compilador esté atento y convierta tu código a
+                JavaScript automáticamente cada vez que guardes cambios en tus archivos TypeScript, añade la bandera
+                <b>** --watch (o -w) **</b> bash <b>** npx tsc -w **</b>
+            </li>
+        </ol>
+
+        <li>¿Qué extensión de archivo se utiliza para los archivos TypeScript? <b>** .ts: **</b> La extensión estándar
+            para archivos de implementación de TypeScript.</li>
+        <li><b>** .tsx **</b> Se utiliza cuando el archivo contiene sintaxis JSX (comúnmente al trabajar con React). Una
+            vez compilado o transpílado, el código TypeScript se transforma en JavaScript estándar utilizando la
+            extensión .js. </li>
+        <li>¿Cómo se define un tipo de dato en TypeScript?</li>
+        <li>En TypeScript, un tipo de dato se define utilizando la sintaxis de anotación de tipo con <b>dos puntos :</b>
+            seguidos del tipo deseado al momento de declarar una variable, parámetro o función. Esto permite aplicar
+            tipado estático para asegurar que los datos coincidan con el formato esperado.</li>
+        <ol type="1">
+            <li>Tipos Primitivos y Básicos: typescript <b>let nombre: string = "Ana"; let edad: number = 28;
+                    let es Activo: boolean = true; let numeros: number[] = [1, 2, 3];</b></li>
+            <li>Interfaces (Para Objetos): Las interfaces son la manera estándar de definir la estructura exacta de un
+                objeto, especificando las propiedades y el tipo de cada una: typescript <b>interface Usuario {
+                    nombre: string; edad: number; es Activo: boolean; }
+                    const usuario1: Usuario = { nombre: "Carlos", edad: 32, es Activo: true };</b></li>
+            <li>Alias de Tipos (type): Te permiten crear un nombre personalizado para un tipo de dato. Son útiles para
+                uniones (combinar varios tipos usando |) o tipos complejos: <b>// Uniendo dos tipos primitivos type ID =
+                    string | number;
+                    let userId: ID = "A123"; user Id = 456; </b></li>
+        </ol>
+        <li>¿Qué son los tipos de unión y cómo se declaran?</li>
+        <li>En programación (específicamente en TypeScript), los tipos de unión (union types) permiten declarar que una
+            variable, parámetro o valor de retorno puede aceptar múltiples tipos de datos. Se definen combinando dos o
+            más tipos utilizando el símbolo de barra vertical; En variables o parámetros de función: El siguiente
+            ejemplo muestra un parámetro que acepta un string o un
+            number:</li>
+        <ol TYPE="a">
+            <li>function procesarId(id: string | number) {
+                console.log(`El ID es: ${id}`);
+                }
+
+                procesarId("A123"); // Válido
+                procesarId(12345); // Válido
+                // procesarId(true); // Error: booleano no está en el tipo de unión</li>
+        </ol>
+        <li>¿Qué es un tipo literal en TypeScript y para qué se utiliza?</li>
+        <li>Un tipo literal en TypeScript te permite definir un valor exacto y específico que una variable o parámetro
+            puede contener. En lugar de usar tipos generales como string o number, utilizas valores concretos (como
+            "activo" o 400) para crear un tipado más estricto y seguro.¿Para qué se utilizan?:</li>
+        <ol type="a">
+            <li></li>
+        </ol>
+        <li>Evitar errores: Restringir valores posibles a un conjunto específico</li>
+        <li>Mejorar el autocompletado: El editor de código (IDE) sabrá exactamente qué opciones ofrecerte.</li>
+        <li>Simular enumeraciones (Enums): Es una práctica muy común para crear estados, opciones o configuraciones.
+        </li>
+
+        <li type="♠">
+            typescript//
+            Definimos los únicos estados posibles
+            type EstadoPedido = "pendiente" | "enviado" | "entregado" | "cancelado";
+
+            function actualizarEstado(id: number, estado: EstadoPedido) {
+            console.log(`El pedido ${id} ahora está ${estado}.`);
+            }
+
+            // Uso correcto
+            actualizarEstado(101, "enviado");
+
+            // Error de TypeScript: Argumento de tipo '"devuelto"' no es asignable al parámetro de tipo 'EstadoPedido'
+            actualizarEstado(102, "devuelto");
+        </li>
+        <li>Tipos de literales más comunes</li>
+        <li>Literales de cadena (String literals): Valores de texto exactos.</li>
+        <li>Literales numéricos (Number literals): Números exactos (ej. type CodigoHttp = 200 | 404 | 500;).</li>
+        <li>¿Qué son los tipos enumerados (Enums) y cómo se crean?</li>
+        <li>Un tipo enumerado (o enum) es un tipo de dato especial que limita una variable a un conjunto fijo de
+            constantes predefinidas. Evita errores al restringir los valores posibles a opciones claras (como días de la
+            semana o estados de un pedido), haciendo el código más legible y seguro.</li>
+        <li>¿Cómo se crean?: La sintaxis varía según el lenguaje, pero por lo general se utiliza la palabra clave enum
+            para definir la estructura, seguida de sus posibles valores separados por comas.</li>
+        <li>Ejemplo en Java:</li>
+        <li>public enum DiaSemana {</li>
+        <li>LUNES, MARTES, MIERCOLES, JUEVES, VIERNES, SABADO, DOMINGO</li>
+        <li>}</li>
+        <li>¿Cómo se define un tipo alias y cuándo es útil?</li>
+        <li>Un tipo alias (o type alias) es una característica de lenguajes de programación (como TypeScript, Python,
+            C++, Rust o Kotlin) que permite asignar un nombre alternativo a un tipo de dato existente. No crea un tipo
+            nuevo, solo es un sobrenombre que facilita la lectura y mantenimiento del código.</li>
+        <li>¿Cuándo es útil?</li>
+        <li>Simplificar tipos complejos: Es ideal para evitar escribir una y otra vez estructuras de datos largas o
+            anidadas (por ejemplo, diccionarios dentro de listas).</li>
+        <li>Mejorar la semántica: Permite que el código refleje mejor el contexto de tu negocio. Por ejemplo, en lugar
+            de usar un String genérico, puedes crear un alias Contraseña (o Password), lo que hace evidente qué dato se
+            espera en esa variable.</li>
+        <li>Facilitar la refactorización: Si necesitas cambiar un tipo de dato en toda tu aplicación (por ejemplo,
+            cambiar un número entero por un decimal), solo tienes que actualizar la definición del alias en un solo
+            lugar.</li>
+        <li>Uniones y tipos avanzados: En lenguajes como TypeScript, se usan para combinar múltiples tipos primitivos.
+            Por ejemplo, definir un alias ResultadoEstado = "Exito" | "Error".</li>
+        <li>typescript</li>
+        <li>type ID = string;</li>
+        <li>type EstadoUsuario = "activo" | "inactivo" | "suspendido";</li>
+        <li>function procesarUsuario(id: ID, estado: EstadoUsuario) {</li>
+        <li>}</li>
+        <li>¿Cómo se definen las funciones con tipos en TypeScript?</li>
+        <li>En TypeScript, las funciones se tipan especificando los tipos de datos de los parámetros y del valor de
+            retorno. Esto asegura que la función reciba exactamente lo que necesita y devuelva el resultado esperado,
+            detectando errores en tiempo de compilación.</li>
+        <ol type="1">
+            <li>Tipos en Parámetros y Retorno</li>
+        </ol>
+        <li>Se añaden los tipos directamente después del nombre del parámetro usando dos puntos :, y después de los
+            paréntesis para el tipo de retorno.</li>
+        <li>typescript</li>
+        <li>function saludar(nombre: string, edad: number): string {</li>
+        <li> return `Hola ${nombre}, tienes ${edad} años.`;</li>
+        <li>}</li>
+        <ol type="1">
+            <li>2 Funciones Anónimas y Flecha</li>
+        </ol>
+        <li>Tienen la misma estructura, ubicando el tipo de retorno antes de la flecha gorda =>.</li>
+        <li>typescript</li>
+        <li>const multiplicar = (a: number, b: number): number => {</li>
+        <li> return a * b;</li>
+        <li>};</li>
+        <ol type="1">
+            <li>3 Valores de Retorno Vacíos (void)</li>
+        </ol>
+        <li>Si una función no retorna ningún valor, su tipo de retorno debe ser void.</li>
+        <li>typescript</li>
+        <li>function imprimirMensaje(mensaje: string): void {</li>
+        <li>console.log(mensaje);</li>
+        <li>}</li>
+        <ol>
+            <li>4 Parámetros Opcionales</li>
+        </ol>
+        <li>Puedes hacer que un parámetro no sea obligatorio añadiendo un signo de interrogación ? antes de los dos
+            puntos.</li>
+        <li>typescript</li>
+        <li>function construirOracion(sujeto: string, verbo: string, objeto?: string): string {</li>
+        <li>return objeto ? `${sujeto} ${verbo} ${objeto}` : `${sujeto} ${verbo}`;</li>
+        <li>}</li>
+        <li>¿Qué son los parámetros opcionales y los parámetros predeterminados en funciones?</li>
+        <li>Los parámetros opcionales permiten llamar a una función sin necesidad de enviar un valor para todos
+            los parámetros definidos. Los parámetros predeterminados son aquellos a los que se les asigna un valor
+            específico en
+            la declaración de la función.</li>
+        <ol type="1">
+            <li>Parámetros Predeterminados (Por Defecto)</li>
+        </ol>
+        <li>Si el usuario no pasa un argumento para este parámetro, la función utiliza el valor establecido pordefecto.
+        </li>
+        <li>Ventaja principal: Evita errores al momento de ejecutar la función cuando falta información y
+            permite definir comportamientos estándar.</li>
+        <li>2. Parámetros Opcionales</li>
+        <li>Son parámetros completamente flexibles que el usuario puede decidir omitir. Si no se les asigna un valor por
+            defecto al declararlos, toman un valor nulo (como undefined o null).</li>
+        <li>Diferencia técnica: En lenguajes de tipado estricto (como TypeScript o C#), un parámetro opcional se suele
+            indicar con un símbolo (ej. ?) o una palabra clave, sin tener que establecer un valor por defecto
+            necesariamente.</li>
+        <li>typescript</li>
+        <li>function obtenerDetallesUsuario(id: number, rol?: string) {</li>
+        <li>// rol es opcional. Si no se envía, su valor será 'undefined'</li>
+        <li>if (rol) {</li>
+        <li>console.log(`Usuario ${id} tiene el rol ${rol}`);</li>
+        <li>} else {</li>
+        <li> console.log(`Usuario ${id} sin rol asignado`);</li>
+        <li>}</li>
+        <li>}</li>
+        <li>¿Cuáles son algunas mejores prácticas para escribir código limpio y mantenible en TypeScript?</li>
+        <li>Para escribir código limpio y mantenible en TypeScript, debes aprovechar su sistema de tipos como
+            herramienta de diseño. Las prácticas clave incluyen habilitar el tipado estricto en el tsconfig.json, evitar
+            el uso del tipo any, utilizar tipos de utilidad (Partial, Pick, etc.) y mantener una arquitectura modular.
+        </li>
+        <ol type="1">
+            <li>Sistema de Tipos y Configuración</li>
+        </ol>
+        <li>Habilita el modo estricto: Asegúrate de que "strict": true esté activado en tu archivo tsconfig.json. Esto
+            activa comprobaciones como noImplicitAny y strictNullChecks, eliminando errores silenciosos.</li>
+        <li>Evita el tipo any: Usar any desactiva por completo el sistema de tipos de TypeScript. Si el tipo de dato es
+            desconocido al momento de compilar, utiliza unknown y realiza una verificación de tipo (type narrowing)
+            posteriormente.</li>
+        <li>Aprovecha la inferencia de tipos: No fuerces la declaración explícita de tipos si TypeScript puede
+            deducirlos por sí mismo (ej. const nombre = "Juan"; no necesita : string).</li>
+        <li>Usa tipos de utilidad: Emplea herramientas nativas como Partial<T>, Pick<T> o Omit<T> para reutilizar tipos
+                        existentes sin tener que crear interfaces desde cero.</li>
+        <ol type="1">
+            <li>2 Arquitectura Modular</li>
+        </ol>
+        <li>Interfaces vs. Tipos (Type Aliases): Usa interface para definir objetos y clases, ya que son extensibles y
+            soportan declaration merging. Usa type para uniones (unions), intersecciones o tipos primitivos.</li>
+        <li>Composición antes que herencia: Construye interfaces pequeñas y combínalas usando el operador de
+            intersección (&) en lugar de crear jerarquías de clases largas y complejas.</li>
+        <li>Nombres descriptivos: Nombra tus variables, funciones y clases de forma que revelen su intención. Si una
+            variable requiere un comentario para explicar qué es, su nombre no es lo suficientemente descriptivo.</li>
+
+
+    </ul>
+
+</main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

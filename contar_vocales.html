@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contar Vocales</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+</head>
+<body class="bg-light">
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card shadow-sm border-0 rounded-4">
+          <div class="card-body p-4 p-md-5">
+            <h1 class="h3 fw-bold text-primary mb-2">Contador de vocales</h1>
+            <p class="text-muted mb-4">Escribe un texto y descubre cuántas vocales contiene.</p>
+
+            <form id="formContador" class="row g-3">
+              <div class="col-12">
+                <label for="texto" class="form-label fw-semibold">Texto</label>
+                <textarea id="texto" class="form-control" rows="5" placeholder="Escribe aquí tu texto..." required></textarea>
+              </div>
+              <div class="col-12 d-flex gap-2">
+                <button type="submit" class="btn btn-primary" id="btnContarVocales">Contar vocales</button>
+                
+              </div>
+            </form>
+
+            <section class="mt-4">
+              <div class="alert alert-info mb-3" role="status">
+                Resultado de la cuenta:
+              </div>
+              <div class="card bg-light border-0">
+                <div class="card-body">
+                  
+                  <p class="mb-0 text-secondary" id="resultado_vocales">Aún no has contado ninguna vocal.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  
+   
+  <script type="module" src="dist/objetoContarVocales.js"></script>
+</body>
+</html>
